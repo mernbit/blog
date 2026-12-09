@@ -1,0 +1,72 @@
+/* utilities */
+@import "./colors.css";
+@import "./utils.css";
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+*:focus{
+  outline: none;
+}
+
+#auth-card {
+  padding: calc(var(--spacing-curves) * 5);
+  border-radius: calc(var(--spacing-curves) * 5);
+  width: 500px;
+}
+
+.selector-container{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: var(--secondary-color);
+  border: 1px solid gray;
+  border-radius: calc(var(--spacing-curves) * 5);
+}
+
+.selector-option{
+  padding: calc(var(--spacing-curves) * 2);
+  border-radius: calc(var(--spacing-curves) * 5);
+  color: var(--black-color);
+}
+.selector-option:hover{
+  cursor: pointer;
+}
+
+.selected-option{
+  background-color: var(--primary-color);
+  color: var(--white-color);
+}
+
+#auth-heading {
+  padding: calc(var(--spacing-curves) * 3) 0;
+}
+
+.auth-field {
+  border: gray 1px solid;
+  padding: calc(var(--spacing-curves) * 3) calc(var(--spacing-curves) * 3);
+  border-radius: calc(var(--spacing-curves) * 2);
+  font-size: larger;
+}
+.auth-label{
+  padding: calc(var(--spacing-curves) * 3) 0;
+}
+
+.submit-btn{
+  background-color: var(--primary-color);
+  border: none;
+  padding: calc(var(--spacing-curves) * 2) calc(var(--spacing-curves) * 12);
+  margin: calc(var(--spacing-curves) * 3) 0 0 0;
+  border-radius: calc(var(--spacing-curves) * 2);
+  font-size: large;
+  font-weight: bold;
+  color: var(--white-color);
+}
+
+.submit-btn:hover{
+  cursor: pointer !important;
+  /* color: var(--white-color); */
+}
