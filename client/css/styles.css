@@ -8,8 +8,17 @@
   box-sizing: border-box;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
-*:focus{
+*:focus {
   outline: none;
+}
+
+#auth-page {
+  background-image: url('https://images.pexels.com/photos/12486830/pexels-photo-12486830.jpeg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  padding: calc(var(--spacing-curves) * 5);
 }
 
 #auth-card {
@@ -18,25 +27,25 @@
   width: 500px;
 }
 
-.selector-container{
+.selector-container {
   display: flex;
   justify-content: space-around;
   align-items: center;
   background-color: var(--secondary-color);
-  border: 1px solid gray;
+  background-color: var(--gray-color);
   border-radius: calc(var(--spacing-curves) * 5);
 }
 
-.selector-option{
+.selector-option {
   padding: calc(var(--spacing-curves) * 2);
   border-radius: calc(var(--spacing-curves) * 5);
   color: var(--black-color);
 }
-.selector-option:hover{
+.selector-option:hover {
   cursor: pointer;
 }
 
-.selected-option{
+.selected-option {
   background-color: var(--primary-color);
   color: var(--white-color);
 }
@@ -51,11 +60,11 @@
   border-radius: calc(var(--spacing-curves) * 2);
   font-size: larger;
 }
-.auth-label{
+.auth-label {
   padding: calc(var(--spacing-curves) * 3) 0;
 }
 
-.submit-btn{
+.submit-btn {
   background-color: var(--primary-color);
   border: none;
   padding: calc(var(--spacing-curves) * 2) calc(var(--spacing-curves) * 12);
@@ -66,7 +75,7 @@
   color: var(--white-color);
 }
 
-.submit-btn:hover{
+.submit-btn:hover {
   cursor: pointer !important;
   /* color: var(--white-color); */
 }

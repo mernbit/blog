@@ -1,6 +1,7 @@
 :root {
-  --primary-color: #fc501a;
+  --primary-color: #000080;
   --secondary-color: #f1f1f1;
+  --gray-color: #d4d4d4;
   --white-color: #fff;
   --black-color: #000;
   --spacing-curves: 4px;

@@ -8,30 +8,37 @@
   </head>
 
   <body>
-    <main class="bg-primary full-height-screen centered-flex">
-      <div class="bg-secondary " id="auth-card">
+    <main id="auth-page" class="full-height-screen centered-flex">
+      <div class="bg-secondary" id="auth-card">
         <div class="auth-selector">
           <div class="selector-container">
-            <p id="login" class="selector-option selected-option width-full text-center">Login</p>
-            <p id="sign_up" class="selector-option width-full text-center">Sign up</p>
+            <p
+              id="login"
+              class="selector-option selected-option width-full text-center"
+            >
+              Login
+            </p>
+            <p id="sign_up" class="selector-option width-full text-center">
+              Sign up
+            </p>
           </div>
         </div>
         <h1 id="auth-heading" class="text-center">Login</h1>
         <hr />
-        <div id="login-form" class="">
+        <div id="login-form" class="hidden">
           <div class="">
-            <label for="email"><p class="auth-label">Email</p></label>
+            <label for="login-email"><p class="auth-label">Email</p></label>
             <input
-              id="email"
+              id="login-email"
               class="auth-field width-full"
               type="email"
               placeholder="Email"
             />
           </div>
           <div class="">
-            <label for="password"><p class="auth-label">Password</p></label>
+            <label for="login-password"><p class="auth-label">Password</p></label>
             <input
-              id="password"
+              id="login-password"
               class="auth-field width-full"
               type="password"
               placeholder="Password"
@@ -41,10 +48,65 @@
             <button class="submit-btn">Login</button>
           </div>
         </div>
-        <div class="sign-up-form"></div>
+        <div id="sign-up-form" class="hidden">
+          <div class="">
+            <div class="">
+              <label for="firstName"
+                ><p class="auth-label">First Name</p></label
+              >
+              <input
+                id="firstName"
+                class="auth-field width-full"
+                type="text"
+                placeholder="First Name"
+              />
+            </div>
+            <div class="">
+              <label for="lastName"><p class="auth-label">Last Name</p></label>
+              <input
+                id="lastName"
+                class="auth-field width-full"
+                type="text"
+                placeholder="Last Name"
+              />
+            </div>
+            <div class="">
+              <label for="register-email"><p class="auth-label">Email</p></label>
+              <input
+                id="register-email"
+                class="auth-field width-full"
+                type="email"
+                placeholder="Email"
+              />
+            </div>
+            <div class="">
+              <label for="register-password"><p class="auth-label">Password</p></label>
+              <input
+                id="register-password"
+                class="auth-field width-full"
+                type="password"
+                placeholder="Password"
+              />
+            </div>
+            <div class="">
+              <label for="confirmPassword"
+                ><p class="auth-label">Confirm Password</p></label
+              >
+              <input
+                id="confirmPassword"
+                class="auth-field width-full"
+                type="password"
+                placeholder="Confirm Password"
+              />
+            </div>
+            <div class="text-center">
+              <button id="submit-signup" class="submit-btn">Sign Up</button>
+            </div>
+          </div>
+        </div>
       </div>
     </main>
-    <!-- <script src="js/script.js"></script> -->
-    <script src="js/auth.js"></script>
+    <!-- <script type="module" src="js/script.js"></script> -->
+    <script type="module" src="js/auth.js"></script>
   </body>
 </html>
