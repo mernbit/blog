@@ -13,7 +13,7 @@
 }
 
 #auth-page {
-  background-image: url('https://images.pexels.com/photos/12486830/pexels-photo-12486830.jpeg');
+  background-image: url("https://images.pexels.com/photos/12486830/pexels-photo-12486830.jpeg");
   background-repeat: no-repeat;
   background-position: center;
   background-attachment: fixed;
@@ -78,4 +78,11 @@
 .submit-btn:hover {
   cursor: pointer !important;
   /* color: var(--white-color); */
+}
+
+.name-fields {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--spacing-curves) * 2);
 }

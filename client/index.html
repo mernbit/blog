@@ -36,7 +36,9 @@
             />
           </div>
           <div class="">
-            <label for="login-password"><p class="auth-label">Password</p></label>
+            <label for="login-password"
+              ><p class="auth-label">Password</p></label
+            >
             <input
               id="login-password"
               class="auth-field width-full"
@@ -45,33 +47,52 @@
             />
           </div>
           <div class="text-center">
-            <button class="submit-btn">Login</button>
+            <button id="submit-login" class="submit-btn">Login</button>
           </div>
         </div>
         <div id="sign-up-form" class="hidden">
           <div class="">
+            <div class="name-fields">
+              <div class="">
+                <label for="firstName"
+                  ><p class="auth-label">First Name</p></label
+                >
+                <input
+                  id="firstName"
+                  class="auth-field width-full"
+                  type="text"
+                  placeholder="First Name"
+                />
+              </div>
+              <div class="">
+                <label for="lastName"
+                  ><p class="auth-label">Last Name</p></label
+                >
+                <input
+                  id="lastName"
+                  class="auth-field width-full"
+                  type="text"
+                  placeholder="Last Name"
+                />
+              </div>
+            </div>
             <div class="">
-              <label for="firstName"
-                ><p class="auth-label">First Name</p></label
+              <label for="register-username"
+                ><p class="auth-label">Username</p></label
               >
               <input
-                id="firstName"
+                id="register-username"
                 class="auth-field width-full"
-                type="text"
-                placeholder="First Name"
+                type="username"
+                title="Only letters and numbers are allowed"
+                pattern="[a-zA-Z0-9]+"
+                placeholder="Username"
               />
             </div>
             <div class="">
-              <label for="lastName"><p class="auth-label">Last Name</p></label>
-              <input
-                id="lastName"
-                class="auth-field width-full"
-                type="text"
-                placeholder="Last Name"
-              />
-            </div>
-            <div class="">
-              <label for="register-email"><p class="auth-label">Email</p></label>
+              <label for="register-email"
+                ><p class="auth-label">Email</p></label
+              >
               <input
                 id="register-email"
                 class="auth-field width-full"
@@ -80,7 +101,9 @@
               />
             </div>
             <div class="">
-              <label for="register-password"><p class="auth-label">Password</p></label>
+              <label for="register-password"
+                ><p class="auth-label">Password</p></label
+              >
               <input
                 id="register-password"
                 class="auth-field width-full"
@@ -106,7 +129,7 @@
         </div>
       </div>
     </main>
-    <!-- <script type="module" src="js/script.js"></script> -->
+    <script src="./config.js"></script>
     <script type="module" src="js/auth.js"></script>
   </body>
 </html>
